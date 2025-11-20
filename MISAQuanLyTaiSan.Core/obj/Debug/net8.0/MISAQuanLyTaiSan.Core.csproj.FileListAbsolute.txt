@@ -1,0 +1,12 @@
+D:\MISAQuanLyTaiSan\MISAQuanLyTaiSanBE\MISAQuanLyTaiSan.Core\bin\Debug\net8.0\MISAQuanLyTaiSan.Core.deps.json
+D:\MISAQuanLyTaiSan\MISAQuanLyTaiSanBE\MISAQuanLyTaiSan.Core\bin\Debug\net8.0\MISAQuanLyTaiSan.Core.dll
+D:\MISAQuanLyTaiSan\MISAQuanLyTaiSanBE\MISAQuanLyTaiSan.Core\bin\Debug\net8.0\MISAQuanLyTaiSan.Core.pdb
+D:\MISAQuanLyTaiSan\MISAQuanLyTaiSanBE\MISAQuanLyTaiSan.Core\obj\Debug\net8.0\MISAQuanLyTaiSan.Core.csproj.AssemblyReference.cache
+D:\MISAQuanLyTaiSan\MISAQuanLyTaiSanBE\MISAQuanLyTaiSan.Core\obj\Debug\net8.0\MISAQuanLyTaiSan.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\MISAQuanLyTaiSan\MISAQuanLyTaiSanBE\MISAQuanLyTaiSan.Core\obj\Debug\net8.0\MISAQuanLyTaiSan.Core.AssemblyInfoInputs.cache
+D:\MISAQuanLyTaiSan\MISAQuanLyTaiSanBE\MISAQuanLyTaiSan.Core\obj\Debug\net8.0\MISAQuanLyTaiSan.Core.AssemblyInfo.cs
+D:\MISAQuanLyTaiSan\MISAQuanLyTaiSanBE\MISAQuanLyTaiSan.Core\obj\Debug\net8.0\MISAQuanLyTaiSan.Core.csproj.CoreCompileInputs.cache
+D:\MISAQuanLyTaiSan\MISAQuanLyTaiSanBE\MISAQuanLyTaiSan.Core\obj\Debug\net8.0\MISAQuanLyTaiSan.Core.dll
+D:\MISAQuanLyTaiSan\MISAQuanLyTaiSanBE\MISAQuanLyTaiSan.Core\obj\Debug\net8.0\refint\MISAQuanLyTaiSan.Core.dll
+D:\MISAQuanLyTaiSan\MISAQuanLyTaiSanBE\MISAQuanLyTaiSan.Core\obj\Debug\net8.0\MISAQuanLyTaiSan.Core.pdb
+D:\MISAQuanLyTaiSan\MISAQuanLyTaiSanBE\MISAQuanLyTaiSan.Core\obj\Debug\net8.0\ref\MISAQuanLyTaiSan.Core.dll
